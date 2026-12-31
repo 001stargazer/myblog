@@ -89,4 +89,4 @@ description: 有些是新的選擇，有些是時間累積的進步，也有些�
 
 算是今年終結前的一個小驚喜。
 
-![[2026-seal-carving-summary.png]]
+![2026｜印章](../images/2026-Review/2026-seal-carving-summary.png)
